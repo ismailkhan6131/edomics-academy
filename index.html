@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Edomics Academy - Industry-aligned life sciences education with cutting-edge technology and career support">
+    <meta name="keywords" content="life sciences, education, training, courses, research">
+    <meta name="author" content="Edomics Academy">
+    <title>Edomics Academy | Life Sciences Education</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="sticky top-0 z-50 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-blue-700">EDOMICS</span>
+                    <span class="ml-1 text-2xl font-light text-slate-500 italic">ACADEMY</span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-blue-600 transition">About Us</a>
+                    <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                    <a href="#programs" class="hover:text-blue-600 transition">Programs</a>
+                    <a href="#tech" class="hover:text-blue-600 transition">Technology</a>
+                    <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <a href="#contact" class="hidden sm:block bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition">
+                        Enroll Now
+                    </a>
+                    <button id="menu-btn" class="md:hidden text-slate-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-3">
+            <a href="#about" class="block text-slate-600 font-medium">About Us</a>
+            <a href="#services" class="block text-slate-600 font-medium">Services</a>
+            <a href="#programs" class="block text-slate-600 font-medium">Programs</a>
+            <a href="#tech" class="block text-slate-600 font-medium">Technology</a>
+            <a href="#contact" class="block text-slate-600 font-medium">Contact</a>
+            <a href="#contact" class="block bg-blue-600 text-white text-center py-2 rounded-lg font-bold">Enroll Now</a>
+        </div>
+    </nav>
+
+    <header class="hero-gradient text-white py-16 lg:py-24 px-4 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center">
+            <div class="w-full lg:w-1/2 text-center lg:text-left z-10">
+                <h1 class="text-3xl sm:text-4xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                    Empowering the Next Generation of <span class="text-blue-400">Life Sciences</span> Professionals 
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    Unlock your potential with industry-aligned training, cutting-edge research support, and career-focused education programs.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <button class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-bold transition">Start Your Journey Today</button>
+                    <button class="border border-slate-500 hover:border-white px-8 py-4 rounded-lg font-bold transition">Explore Our Programs</button>
+                </div>
+            </div>
+            <div class="w-full lg:w-1/2 mt-12 lg:mt-0 flex justify-center relative">
+                <div class="w-64 h-64 sm:w-80 sm:h-80 bg-blue-500/10 rounded-full flex items-center justify-center border border-blue-500/20">
+                    <i class="fas fa-dna text-6xl sm:text-8xl text-blue-400 animate-pulse"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-16 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl sm:text-3xl font-bold text-center mb-12">Comprehensive Life Sciences Education Solutions</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fas fa-graduation-cap text-blue-600 text-2xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">Academic Programs</h3>
+                    <p class="text-sm text-slate-500 mb-4">Industry-recognized certifications and degree-linked programs.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fas fa-microchip text-green-600 text-2xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">Technology Platforms</h3>
+                    <p class="text-sm text-slate-500 mb-4">Virtual labs and AI-driven personalized learning paths.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fas fa-flask text-purple-600 text-2xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">Research & Innovation</h3>
+                    <p class="text-sm text-slate-500 mb-4">Contract research and innovation incubation support.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fas fa-user-tie text-orange-600 text-2xl mb-4"></i>
+                    <h3 class="font-bold text-lg mb-2">Career Services</h3>
+                    <p class="text-sm text-slate-500 mb-4">Placement support with a success rate exceeding 85%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 order-2 lg:order-1">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-6">Cutting-Edge Educational Technology</h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                <i class="fas fa-vr-cardboard"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Virtual Laboratory Environment</h4>
+                                <p class="text-sm text-slate-600">Practice complex procedures virtually in a risk-free environment.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Mobile Learning Solutions</h4>
+                                <p class="text-sm text-slate-600">Access content anytime, anywhere with offline synchronization.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 order-1 lg:order-2">
+                    <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80" alt="Tech" class="rounded-2xl shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Ready to Transform Your Life Sciences Career?</h2>
+                <p class="text-slate-400">Join thousands of successful professionals today.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center border-t border-slate-800 pt-12">
+                <div>
+                    <h4 class="text-blue-400 font-bold mb-2">Admissions</h4>
+                    <p class="text-sm">admissions@edomicsacademy.com</p>
+                </div>
+                <div>
+                    <h4 class="text-blue-400 font-bold mb-2">Corporate Training</h4>
+                    <p class="text-sm">corporate@edomicsacademy.com</p>
+                </div>
+                <div>
+                    <h4 class="text-blue-400 font-bold mb-2">Technical Support</h4>
+                    <p class="text-sm">support@edomicsacademy.com</p>
+                </div>
+                <div>
+                    <h4 class="text-blue-400 font-bold mb-2">Call Now</h4>
+                    <p class="text-sm">+91-XXXX-XXXXXX</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-slate-800 mt-12 pt-12">
+                <div>
+                    <h4 class="text-blue-400 font-bold mb-4 text-lg">Office Hours</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><span class="font-semibold">Monday - Friday:</span> 9:00 AM - 6:00 PM</li>
+                        <li><span class="font-semibold">Saturday:</span> 10:00 AM - 4:00 PM</li>
+                        <li><span class="font-semibold">Sunday:</span> Closed</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-blue-400 font-bold mb-4 text-lg">Quick Connect</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><span class="font-semibold">Admissions Enquiry:</span> admissions@edomicsacademy.com</li>
+                        <li><span class="font-semibold">Corporate Training:</span> corporate@edomicsacademy.com</li>
+                        <li><span class="font-semibold">Research Collaboration:</span> research@edomicsacademy.com</li>
+                        <li><span class="font-semibold">Technical Support:</span> support@edomicsacademy.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-slate-500 py-10 px-4 text-center sm:text-left">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-6">
+            <p class="text-xs">© 2026 Edomics Academy Pvt. Ltd. All rights reserved.</p>
+            <div class="flex gap-4 text-xl">
+                <i class="fab fa-linkedin hover:text-white cursor-pointer"></i>
+                <i class="fab fa-twitter hover:text-white cursor-pointer"></i>
+                <i class="fab fa-youtube hover:text-white cursor-pointer"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enrollment Modal -->
+    <div id="enrollModal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md transform transition-all">
+            <div class="flex justify-between items-center p-6 border-b border-slate-200">
+                <h3 class="text-2xl font-bold text-slate-900">Enroll Now</h3>
+                <button id="closeModal" class="text-slate-500 hover:text-slate-700 transition">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <form id="enrollForm" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Full Name</label>
+                    <input type="text" name="name" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Your name">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Email Address</label>
+                    <input type="email" name="email" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="your@email.com">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Phone Number</label>
+                    <input type="tel" name="phone" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="+91-XXXXXXXXXX">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Program Interest</label>
+                    <select name="program" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">Select a program</option>
+                        <option value="academic">Academic Programs</option>
+                        <option value="technology">Technology Platforms</option>
+                        <option value="research">Research & Innovation</option>
+                        <option value="career">Career Services</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Message</label>
+                    <textarea name="message" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" rows="3" placeholder="Tell us about your interest..."></textarea>
+                </div>
+                <div class="flex gap-3 pt-4">
+                    <button type="button" id="cancelBtn" class="flex-1 px-4 py-2 border border-slate-300 text-slate-700 rounded-lg font-semibold hover:bg-slate-50 transition">Cancel</button>
+                    <button type="submit" class="flex-1 px-4 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>

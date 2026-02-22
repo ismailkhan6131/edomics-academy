@@ -1,0 +1,28 @@
+{
+  "name": "edomics-academy",
+  "version": "1.0.0",
+  "description": "Edomics Academy - Life Sciences Education Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -o",
+    "dev": "npx http-server . -p 8000",
+    "build": "echo 'Build process - add your build tools here'",
+    "test": "echo 'Test process - add your test tools here'"
+  },
+  "keywords": [
+    "education",
+    "life-sciences",
+    "training",
+    "academy"
+  ],
+  "author": "Edomics Academy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edomicsacademy/website.git"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.0.0",
+    "postcss": "^8.4.0"
+  }
+}
